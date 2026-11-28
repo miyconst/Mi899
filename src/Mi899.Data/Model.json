@@ -498,6 +498,43 @@
       ]
     },
     {
+      "Id": "jginyue-x99m-d4-argb",
+      "Name": "Jginyue X99M Gaming D4/ARGB",
+      "Brand": "Jginyue",
+      "Model": "X99M Gaming D4/ARGB",
+      "Version": "",
+      "Tags": [ "jginyue", "ddr4", "x99", "c612", "argb", "rgb" ],
+      "Description": "",
+      "ToolIds": [ "fpt-w64-9.1.10.1000", "afu-win-x64-5.12.03.2045" ],
+      "Images": [
+        {
+          "Name": "Top view",
+          "Url": "Images/Jginyue X99M Gaming D4-ARGB/TopView.jpg"
+        },
+        {
+          "Name": "IO panel",
+          "Url": "Images/Jginyue X99M Gaming D4-ARGB/IoPanel.jpg"
+        }
+      ],
+      "Links": [
+        {
+          "Author": "Miyconst",
+          "Name": "Unboxing Jginyue X99M D4 ARGB motherboard with five A-RGB headers",
+          "Url": "https://youtu.be/EI6MYRSFcUU"
+        },
+        {
+          "Author": "Miyconst",
+          "Name": "AliExpress",
+          "Url": "https://s.click.aliexpress.com/e/_c3DoFo8h"
+        },
+        {
+          "Author": "Jginyue",
+          "Name": "Jginyue X99M Gaming D4/ARGB",
+          "Url": "https://jginyue.com/index/Article/show/cat_id/48/id/195"
+        }
+      ]
+    },
+    {
       "Id": "machinist-x99-xd4",
       "Name": "Machinist X99-XD4",
       "Brand": "Machinist",
@@ -4609,6 +4646,24 @@
       },
       "Chipsets": [ "C612", "X99" ],
       "Tags": [ "machinist", "x99-xd4", "ddr4", "stock" ]
+    },
+    {
+      "Id": "jginyue-x99m-d4-argb",
+      "Name": "Stock Jginyue X99M Gaming D4/ARGB",
+      "MotherboardIds": [ "jginyue-x99m-d4-argb" ],
+      "FileName": "Bioses/jginyue-x99m-d4-argb.rom.zip",
+      "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/jginyue-x99m-d4-argb.rom.zip",
+      "Description": "BIOS Message: X9MPA Ver:004 05/12/2025 20:17:18",
+      "Properties": {
+        "Version": "004 2025-12-05",
+        "BIOS Tag": "X9MPA004",
+        "BIOS Settings": "Default",
+        "RAM timings": "Available",
+        "Above 4G Decoding": "Available",
+        "Resizable Bar": "Available"
+      },
+      "Chipsets": [ "C612", "X99" ],
+      "Tags": [ "jginyue", "x99m", "ddr4", "stock", "argb" ]
     },
     {
       "Id": "machinist-x99-xd4.mi8.rom",
