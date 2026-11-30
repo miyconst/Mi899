@@ -2645,7 +2645,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "Koshak1013",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-TF-Q"
       },
@@ -2661,7 +2661,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "Koshak1013",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-TF-Q",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -2681,7 +2681,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "Koshak1013",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-TF-Q",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -2701,7 +2701,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "Koshak1013",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-TF-Q",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -2721,7 +2721,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "Koshak1013",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-TF-Q",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -2741,7 +2741,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "Koshak1013",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-TF-Q",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -2761,7 +2761,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "Koshak1013",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-TF-Q",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -2787,14 +2787,14 @@
     },
     {
       "Id": "js-x99-d8-svk",
-      "Name": "Stock JingSha X99-D8, RAM timings",
+      "Name": "Stock JingSha X99-D8, RAM Timings",
       "MotherboardIds": [ "js-x99-d8" ],
       "FileName": "Bioses/jingsha-x99-d8-svk.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/jingsha-x99-d8-svk.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Author": "VK user Sergey",
         "URL": "https://bit.ly/3hzcavK"
       },
@@ -3225,28 +3225,28 @@
     },
     {
       "Id": "mn-x99z.mi8",
-      "Name": "Stock Machinist X99Z, RAM timings",
+      "Name": "Stock Machinist X99Z, RAM Timings",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.mi8.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.mi8.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked"
+        "RAM Timings": "Unlocked"
       },
       "Chipsets": [ "X99", "C612" ],
       "Tags": [ "machinist", "x99z", "stock", "x99", "c612" ]
     },
     {
       "Id": "mn-x99z.tu.mi8",
-      "Name": "Stock Machinist X99Z, RAM timings, TU EFI",
+      "Name": "Stock Machinist X99Z, RAM Timings, TU EFI",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.tu.mi8.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.tu.mi8.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Turbo Unlock Driver": "Manual EFI installation is required"
       },
       "Chipsets": [ "X99", "C612" ],
@@ -3254,14 +3254,14 @@
     },
     {
       "Id": "mn-x99z.mi8.macos",
-      "Name": "Stock Machinist X99Z, RAM timings, macOS",
+      "Name": "Stock Machinist X99Z, RAM Timings, macOS",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.mi8.macos.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.mi8.macos.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "macOS optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Boot Logo": "macOS"
       },
       "Chipsets": [ "X99", "C612" ],
@@ -3269,14 +3269,14 @@
     },
     {
       "Id": "mn-x99z.tu.v3p0.mi8",
-      "Name": "Stock Machinist X99Z, RAM timings, TU FFS",
+      "Name": "Stock Machinist X99Z, RAM Timings, TU FFS",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.tu.v3p0.mi8.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.tu.v3p0.mi8.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "Default",
         "IMC Voltage": "Default",
         "Turbo Unlock Driver": "v3_payne_0_0.ffs"
@@ -3286,14 +3286,14 @@
     },
     {
       "Id": "mn-x99z.tu.v3p50.mi8",
-      "Name": "Stock Machinist X99Z, RAM timings, TU FFS -50/50mv",
+      "Name": "Stock Machinist X99Z, RAM Timings, TU FFS -50/50mv",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.tu.v3p50.mi8.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.tu.v3p50.mi8.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-50mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_50_50.ffs"
@@ -3303,14 +3303,14 @@
     },
     {
       "Id": "mn-x99z.tu.v3p70.mi8",
-      "Name": "Stock Machinist X99Z, RAM timings, TU FFS -70/50mv",
+      "Name": "Stock Machinist X99Z, RAM Timings, TU FFS -70/50mv",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.tu.v3p70.mi8.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.tu.v3p70.mi8.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-70mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_70_50.ffs"
@@ -3320,14 +3320,14 @@
     },
     {
       "Id": "mn-x99z.tu.v3p80.mi8",
-      "Name": "Stock Machinist X99Z, RAM timings, TU FFS -80/50mv",
+      "Name": "Stock Machinist X99Z, RAM Timings, TU FFS -80/50mv",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.tu.v3p80.mi8.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.tu.v3p80.mi8.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-80mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_80_50.ffs"
@@ -3337,14 +3337,14 @@
     },
     {
       "Id": "mn-x99z.tu.v3p90.mi8",
-      "Name": "Stock Machinist X99Z, RAM timings, TU FFS -90/50mv",
+      "Name": "Stock Machinist X99Z, RAM Timings, TU FFS -90/50mv",
       "MotherboardIds": [ "mn-x99z", "az-x99-pe7" ],
       "FileName": "Bioses/machinist-x99z.tu.v3p90.mi8.rom.zip",
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99z.tu.v3p90.mi8.rom.zip",
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-90mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_90_50.ffs"
@@ -3670,7 +3670,7 @@
       "DownloadUrl": "https://www.patreon.com/BIOSiEngineer/shop/machinist-e5-rs9-bx99da08-gamers-bios-139771",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Overclocking": "Supported",
         "Resizable Bar": "Available",
         "Smart Fan": "Works",
@@ -3690,7 +3690,7 @@
       "DownloadUrl": "https://www.patreon.com/BIOSiEngineer/shop/machinist-e5-mr9a-pro-max-bx99da04-bios-108674",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Overclocking": "Supported",
         "Resizable Bar": "Available",
         "Smart Fan": "Works",
@@ -3710,7 +3710,7 @@
       "DownloadUrl": "https://www.patreon.com/BIOSiEngineer/shop/machinist-x99-d8-max-c612ds01-bios-290587",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Overclocking": "Supported",
         "Resizable Bar": "Available",
         "Smart Fan": "Works",
@@ -3744,7 +3744,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked"
+        "RAM Timings": "Unlocked"
       },
       "Chipsets": [ "Q87" ],
       "Tags": [ "machinist", "x99-rs9", "stock", "q87" ]
@@ -3758,7 +3758,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported"
@@ -3777,7 +3777,7 @@
         "BIOS Tag": "CNC20002",
         "BIOS Message": "CNC20 Ver:002 03/11/2026 10:29:12",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported"
@@ -3796,7 +3796,7 @@
         "BIOS Tag": "CNC20002",
         "BIOS Message": "CNC20 Ver:002 03/11/2026 10:29:12",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -3818,7 +3818,7 @@
         "BIOS Tag": "CNC20002",
         "BIOS Message": "CNC20 Ver:002 03/11/2026 10:29:12",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -3844,7 +3844,7 @@
         "BIOS Tag": "CNC20002",
         "BIOS Message": "CNC20 Ver:002 03/11/2026 10:29:12",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -3870,7 +3870,7 @@
         "BIOS Tag": "CNC20002",
         "BIOS Message": "CNC20 Ver:002 03/11/2026 10:29:12",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -3896,7 +3896,7 @@
         "BIOS Tag": "CNC20002",
         "BIOS Message": "CNC20 Ver:002 03/11/2026 10:29:12",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -3922,7 +3922,7 @@
         "BIOS Tag": "CNC20002",
         "BIOS Message": "CNC20 Ver:002 03/11/2026 10:29:12",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -3948,7 +3948,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported"
@@ -3967,7 +3967,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -3988,7 +3988,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4013,7 +4013,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4038,7 +4038,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4063,7 +4063,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4088,7 +4088,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4113,7 +4113,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4139,7 +4139,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4165,7 +4165,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4191,7 +4191,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4217,7 +4217,7 @@
         "BIOS Tag": "X99H8816",
         "BIOS Message": "X99 BIOS Date: 10/12/2024 Ver: X99 K9S",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "N/A",
         "TPM 2.0": "Supported",
@@ -4241,7 +4241,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4261,7 +4261,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4284,7 +4284,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4307,7 +4307,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4330,7 +4330,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4353,7 +4353,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4376,7 +4376,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4399,7 +4399,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -4423,7 +4423,7 @@
       "Properties": {
         "Version": "5.11 2024-06-07",
         "BIOS Settings": "Default",
-        "RAM timings": "Not Available",
+        "RAM Timings": "Not Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -4440,7 +4440,7 @@
       "Properties": {
         "Version": "5.11 2024-06-07",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Url": "https://youtu.be/Uqza78lIKZw?si=LKWfwNtkJW5E1sb9",
@@ -4464,7 +4464,7 @@
         "BIOS Tag": "G796K010",
         "BIOS Date": "09/05/2025",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -4484,7 +4484,7 @@
         "BIOS Tag": "G796K010",
         "BIOS Date": "09/05/2025",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -4504,7 +4504,7 @@
         "BIOS Tag": "G796K010",
         "BIOS Date": "09/05/2025",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -4528,7 +4528,7 @@
         "BIOS Tag": "G796K010",
         "BIOS Date": "09/05/2025",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -4552,7 +4552,7 @@
         "BIOS Tag": "G796K010",
         "BIOS Date": "09/05/2025",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -4576,7 +4576,7 @@
         "BIOS Tag": "G796K010",
         "BIOS Date": "09/05/2025",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -4600,7 +4600,7 @@
         "BIOS Tag": "G796K010",
         "BIOS Date": "09/05/2025",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -4622,7 +4622,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "003 2025-11-13",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -4640,7 +4640,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -4655,10 +4655,11 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/jginyue-x99m-d4-argb.rom.zip",
       "Description": "BIOS Message: X9MPA Ver:004 05/12/2025 20:17:18",
       "Properties": {
+        "BIOS Chip": "FM25W128",
         "Version": "004 2025-12-05",
         "BIOS Tag": "X9MPA004",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -4816,7 +4817,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -4836,7 +4837,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -4856,7 +4857,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -4879,7 +4880,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -4902,7 +4903,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -4925,7 +4926,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -4948,7 +4949,7 @@
         "Important": "⚠️ Only for the first version of X99-XD3/4 without VRM radiator fan and with W25Q128FV BIOS chip",
         "Version": "002 2025-05-07",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -4972,7 +4973,7 @@
         "Version": "003 2026-05-07",
         "BIOS Tag": "X9XD3003",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -4991,7 +4992,7 @@
         "Version": "003 2026-05-07",
         "BIOS Tag": "X9XD3003",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5012,7 +5013,7 @@
         "Version": "003 2026-05-07",
         "BIOS Tag": "X9XD3003",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5036,7 +5037,7 @@
         "Version": "003 2026-05-07",
         "BIOS Tag": "X9XD3003",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5060,7 +5061,7 @@
         "Version": "003 2026-05-07",
         "BIOS Tag": "X9XD3003",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5084,7 +5085,7 @@
         "Version": "003 2026-05-07",
         "BIOS Tag": "X9XD3003",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5108,7 +5109,7 @@
         "Version": "003 2026-05-07",
         "BIOS Tag": "X9XD3003",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5130,7 +5131,7 @@
       "Properties": {
         "BIOS Tag": "X9MRS010",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -5147,7 +5148,7 @@
       "Properties": {
         "BIOS Tag": "X9MRS010",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5166,7 +5167,7 @@
       "Properties": {
         "BIOS Tag": "X9MRS010",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5188,7 +5189,7 @@
       "Properties": {
         "BIOS Tag": "X9MRS010",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5210,7 +5211,7 @@
       "Properties": {
         "BIOS Tag": "X9MRS010",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5232,7 +5233,7 @@
       "Properties": {
         "BIOS Tag": "X9MRS010",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5254,7 +5255,7 @@
       "Properties": {
         "BIOS Tag": "X9MRS010",
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Restore On AC Power Loss": "Unlocked",
@@ -5276,7 +5277,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -5295,7 +5296,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Enabled",
         "Resizable Bar": "Enabled",
         "TPM 2.0": "Supported",
@@ -5316,7 +5317,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Enabled",
         "Resizable Bar": "Enabled",
         "TPM 2.0": "Supported",
@@ -5341,7 +5342,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Enabled",
         "Resizable Bar": "Enabled",
         "TPM 2.0": "Supported",
@@ -5366,7 +5367,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Enabled",
         "Resizable Bar": "Enabled",
         "TPM 2.0": "Supported",
@@ -5391,7 +5392,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Enabled",
         "Resizable Bar": "Enabled",
         "TPM 2.0": "Supported",
@@ -5416,7 +5417,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Enabled",
         "Resizable Bar": "Enabled",
         "TPM 2.0": "Supported",
@@ -5441,7 +5442,7 @@
       "Properties": {
         "Version": "0.01 x64",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Enabled",
         "Resizable Bar": "Enabled",
         "TPM 2.0": "Supported",
@@ -5467,7 +5468,7 @@
         "Warning": "This BIOS was not tested by me (Miyconst)",
         "Author": "https://github.com/Performensch",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -5483,7 +5484,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available"
       },
@@ -5499,7 +5500,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -5519,7 +5520,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -5539,7 +5540,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -5559,7 +5560,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -5579,7 +5580,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -5599,7 +5600,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -5747,7 +5748,7 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99-k9.oc.ru.rom.zip",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "URL": "https://forums.overclockers.ru/viewtopic.php?f=1&t=602922"
       },
       "Chipsets": [ "X99", "C612" ],
@@ -5761,7 +5762,7 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99-k9.oc.ru.s3tt.5050.rom.zip",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "URL": "https://forums.overclockers.ru/viewtopic.php?f=1&t=602922",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
         "CPU Voltage": "-50mv",
@@ -5779,7 +5780,7 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99-k9.oc.ru.s3tt.6050.rom.zip",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "URL": "https://forums.overclockers.ru/viewtopic.php?f=1&t=602922",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
         "CPU Voltage": "-60mv",
@@ -5797,7 +5798,7 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99-k9.oc.ru.s3tt.7050.rom.zip",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "URL": "https://forums.overclockers.ru/viewtopic.php?f=1&t=602922",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
         "CPU Voltage": "-70mv",
@@ -5815,7 +5816,7 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99-k9.oc.ru.s3tt.8050.rom.zip",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "URL": "https://forums.overclockers.ru/viewtopic.php?f=1&t=602922",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
         "CPU Voltage": "-80mv",
@@ -5833,7 +5834,7 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99-k9.oc.ru.s3tt.9050.rom.zip",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "URL": "https://forums.overclockers.ru/viewtopic.php?f=1&t=602922",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
         "CPU Voltage": "-90mv",
@@ -5851,7 +5852,7 @@
       "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/machinist-x99-k9.oc.ru.s3tt.10050.rom.zip",
       "Description": "",
       "Properties": {
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "URL": "https://forums.overclockers.ru/viewtopic.php?f=1&t=602922",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
         "CPU Voltage": "-100mv",
@@ -6040,7 +6041,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked"
+        "RAM Timings": "Unlocked"
       },
       "Chipsets": [ "B85", "Q85", "H81" ],
       "Tags": [ "jingsha", "x99m", "g2", "b85", "q85" ]
@@ -6054,7 +6055,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Turbo Unlock Driver": "Manual EFI installation is required"
       },
       "Chipsets": [ "B85", "Q85", "H81" ],
@@ -6069,7 +6070,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "Default",
         "IMC Voltage": "Default",
         "Turbo Unlock Driver": "v3_payne_0_0.ffs"
@@ -6086,7 +6087,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-50mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_50_50.ffs"
@@ -6103,7 +6104,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-70mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_70_50.ffs"
@@ -6120,7 +6121,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-80mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_80_50.ffs"
@@ -6137,7 +6138,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimal",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "CPU Voltage": "-90mv",
         "IMC Voltage": "-50mv",
         "Turbo Unlock Driver": "v3_payne_90_50.ffs"
@@ -6177,7 +6178,7 @@
       "Properties": {
         "Edition": "Kupi Deshevo",
         "RAM Speed": "Up to DDR3-2133",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Url": "https://xeon-e5450.ru/socket-2011/motherboards/x79-v2-81/"
       },
       "Chipsets": [ "X79", "C602" ],
@@ -6236,7 +6237,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4"
       },
@@ -6252,7 +6253,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Resizable Bar": "Available"
@@ -6269,7 +6270,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "Manual EFI installation is required",
@@ -6287,7 +6288,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6307,7 +6308,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6327,7 +6328,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6347,7 +6348,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6367,7 +6368,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6387,7 +6388,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Source": "ТехноПланета",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6422,7 +6423,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Logo": "Huananzhi",
-        "RAM timings": "Available"
+        "RAM Timings": "Available"
       },
       "Chipsets": [ "Q87" ],
       "Tags": [ "huananzhi", "qd4", "q87", "ddr4" ]
@@ -6436,7 +6437,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "ReBarDxe": "Injected",
         "Logo": "Huananzhi"
       },
@@ -6452,7 +6453,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "ReBarDxe": "Injected",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -6472,7 +6473,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "ReBarDxe": "Injected",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -6492,7 +6493,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "ReBarDxe": "Injected",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -6512,7 +6513,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "ReBarDxe": "Injected",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -6532,7 +6533,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "ReBarDxe": "Injected",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -6552,7 +6553,7 @@
       "Description": "",
       "Properties": {
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "ReBarDxe": "Injected",
         "Logo": "Huananzhi",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -6725,7 +6726,7 @@
         "BIOS Tag": "X9QD3004",
         "BIOS Message": "X9QD3 Ver:004 07/03/2026 10:04:56",
         "BIOS Settings": "Default",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported"
@@ -6744,7 +6745,7 @@
         "BIOS Tag": "X9QD3004",
         "BIOS Message": "X9QD3 Ver:004 07/03/2026 10:04:56",
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -6764,7 +6765,7 @@
         "BIOS Tag": "X9QD3004",
         "BIOS Message": "X9QD3 Ver:004 07/03/2026 10:04:56",
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -6788,7 +6789,7 @@
         "BIOS Tag": "X9QD3004",
         "BIOS Message": "X9QD3 Ver:004 07/03/2026 10:04:56",
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -6812,7 +6813,7 @@
         "BIOS Tag": "X9QD3004",
         "BIOS Message": "X9QD3 Ver:004 07/03/2026 10:04:56",
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -6836,7 +6837,7 @@
         "BIOS Tag": "X9QD3004",
         "BIOS Message": "X9QD3 Ver:004 07/03/2026 10:04:56",
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -6860,7 +6861,7 @@
         "BIOS Tag": "X9QD3004",
         "BIOS Message": "X9QD3 Ver:004 07/03/2026 10:04:56",
         "BIOS Settings": "Miyconst optimized",
-        "RAM timings": "Available",
+        "RAM Timings": "Available",
         "Above 4G Decoding": "Available",
         "Resizable Bar": "Available",
         "TPM 2.0": "Supported",
@@ -6883,7 +6884,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4",
         "Turbo Unlock Driver": "Manual EFI installation is required"
@@ -6901,7 +6902,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6921,7 +6922,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6941,7 +6942,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6961,7 +6962,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -6981,7 +6982,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -7001,7 +7002,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Huananzhi%20X99-ZD4",
         "Turbo Unlock Driver": "S3TurboHack V0.2",
@@ -7020,7 +7021,7 @@
       "Description": "This BIOS was read with a CH341A.",
       "Properties": {
         "BIOS Settings": "Default",
-        "RAM timings": "Locked"
+        "RAM Timings": "Locked"
       },
       "Chipsets": [ "X99", "C612" ],
       "Tags": [ "panshi", "c612", "x99", "ddr4" ]
@@ -7035,7 +7036,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Panshi%20X99-D4%20PLUS"
       },
@@ -7052,7 +7053,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/tree/master/Panshi%20X99-D4%20PLUS",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -7086,7 +7087,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/blob/master/ZX-99D3A4/ZX99D3A4_200526_kot.zip"
       },
@@ -7103,7 +7104,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "Overclocking": "Works",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4"
@@ -7121,7 +7122,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4",
         "CPU Voltage": "Default",
@@ -7141,7 +7142,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -7162,7 +7163,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -7183,7 +7184,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -7204,7 +7205,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -7225,7 +7226,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -7246,7 +7247,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "BIOS-iEngineer",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "URL": "https://github.com/BIOS-iEngineer/qiyida-zx-99d3a4",
         "Turbo Unlock Driver": "S3TurboHack V1.53",
@@ -7564,7 +7565,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Url": "https://github.com/Koshak1013/HuananzhiX99_BIOS_mods/blob/master/Huananzhi%20X99-CH8/HNX99CH8_210507_kot.zip"
       },
@@ -7581,7 +7582,7 @@
       "Properties": {
         "BIOS Settings": "Default",
         "Author": "Koshak1013",
-        "RAM timings": "Unlocked",
+        "RAM Timings": "Unlocked",
         "BCLK": "100.00 MHz",
         "Turbo Unlock Driver": "Ultimate Patcher Tool",
         "UPT Url": "https://nalex.me/ultimate-patcher-tool/",
