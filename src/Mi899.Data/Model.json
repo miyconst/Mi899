@@ -78,6 +78,37 @@
       ]
     },
     {
+      "Id": "hsgm-d15xx-itx-nas",
+      "Name": "HSGM D15xx-ITX NAS",
+      "Brand": "HSGM",
+      "Model": "D15xx-ITX",
+      "Version": "",
+      "Tags": [ "mitx", "ddr3", "c224", "nas" ],
+      "ToolIds": [ "sps-fpt-w64-1.1.32.34" ],
+      "Images": [
+        {
+          "Name": "Top View",
+          "Url": "Images/HSGM D15xx-ITX NAS/TopView.jpg"
+        },
+        {
+          "Name": "IO panel",
+          "Url": "Images/HSGM D15xx-ITX NAS/IoPanel.jpg"
+        }
+      ],
+      "Links": [
+        {
+          "Author": "Miyconst",
+          "Name": "Unboxing Mini-ITX NAS/router motherboard with Xeon D-1581 16C/32T and 2 x DDR3 memory slots",
+          "Url": "https://www.youtube.com/watch?v=sQljEaMDxr0"
+        },
+        {
+          "Author": "Miyconst",
+          "Name": "AliExpress: HSGM D15xx-ITX NAS",
+          "Url": "https://s.click.aliexpress.com/e/_c3ouXbx7"
+        }
+      ]
+    },
+    {
       "Id": "asrock-imb-194-d",
       "Name": "ASRock IMB-194-D",
       "Brand": "ASRock",
@@ -3765,6 +3796,25 @@
       },
       "Chipsets": [ "Q85" ],
       "Tags": [ "qiyida", "e5-a99", "stock", "q85" ]
+    },
+    {
+      "Id": "hsgm-d15xx-itx-nas",
+      "Name": "Stock Topton CW-NAS-C612-20G V2",
+      "MotherboardIds": [ "hsgm-d15xx-itx-nas" ],
+      "FileName": "Bioses/hsgm-d15xx-itx-nas.rom.zip",
+      "DownloadUrl": "https://github.com/miyconst/Mi899/raw/master/src/Mi899.Data/Bioses/hsgm-d15xx-itx-nas.rom.zip",
+      "Description": "",
+      "Properties": {
+        "BIOS Tag": "0ACFK21010",
+        "BIOS Message": "D15xx-ITX Ver:31 40/15/2026 FlxPC",
+        "BIOS Settings": "Default",
+        "RAM Timings": "Available",
+        "Above 4G Decoding": "Available",
+        "Resizable Bar": "Not available",
+        "TPM 2.0": "Not available"
+      },
+      "Chipsets": [ "C224" ],
+      "Tags": [ "hsgm", "nas", "stock", "c224", "ddr3" ]
     },
     {
       "Id": "topton-cw-ns-c612-20g-v2",
