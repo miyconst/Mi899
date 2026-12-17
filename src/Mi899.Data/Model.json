@@ -7610,6 +7610,14 @@
       "FileName": "Tools/fpt-w64-11.8.50.3460.zip"
     },
     {
+      "Id": "sps-fpt-w64-1.1.32.34",
+      "Name": "Flash Programming Tool (FPT) for Server Platform Services 1.1.32.34",
+      "Version": "1.1.32.34",
+      "DumpCommand": "spsFPTW64.exe -d {0}",
+      "FlashCommand": "spsFPTW64.exe -f {0}",
+      "FileName": "Tools/sps-fpt-w64-1.1.32.34.zip"
+    },
+    {
       "Id": "afu-win-x64-5.12.03.2045",
       "Name": "AMI Flasher Utility (AfuWin) 5.12",
       "Version": "5.12.03.2045",
