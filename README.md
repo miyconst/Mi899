@@ -37,6 +37,8 @@ Alternatively you can:
 
 This application is designed to simplify the life of the Chinese LGA 2011-3 X99 motherboard owners and collect useful information about the motherboards and compatible BIOS modifications.
 
+[X99-XD4 Ver:002 with the Xeon E5-2680 v4: Mi8 O.C. defaults and observed turbo ratios](docs/x99-xd4-e5-2680-v4.md).
+
 Read full readme - [`src/Mi899/README.md`](src/Mi899/README.md).
 
 ## Requirements
